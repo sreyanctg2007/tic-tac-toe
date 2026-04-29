@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Tic-Tac-Toe <span>Pro</span></h1>
+            <div id="stopwatch">00:00</div>
+        </header>
+
+        <div class="game-area">
+            <div class="stats-panel">
+                <h3>Scoreboard</h3>
+                <p>Player (X): <span id="scoreX">0</span></p>
+                <p>Player 2 (O): <span id="scoreO">0</span></p>
+                <hr>
+                <h3>Settings</h3>
+                <select id="gameMode">
+                    <option value="pvp">2 Players</option>
+                    <option value="cpu">Vs Computer</option>
+                </select>
+                <button id="startBtn" style="background-color: #4ecca3;">Start Game</button>
+                <button id="resetBtn">Reset Game</button>
+            </div>
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+        </div>
+
+        <div class="history">
+            <h3>Previous Result: <span id="prevResult">None</span></h3>
+        </div>
+        <div class="">
+        <h4>This game create by: <span id="owner">Sreyan Dutta Antu</span></h4>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
